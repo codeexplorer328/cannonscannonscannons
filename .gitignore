@@ -1,0 +1,4 @@
+plugin/target/
+*.iml
+.idea/
+__pycache__/
